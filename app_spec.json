@@ -1,0 +1,1 @@
+{"name": "41-your-task-is-to-create-a-stati-firebase-094232", "spec": {"port": 8000, "containers": [{"image": "", "name": "41-your-task-is-to-create-a-stati-firebase-094232", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
